@@ -19,7 +19,7 @@ This repository contains translation files contributed by the GRVT community. By
 - Maintain the same key structure as the base English file
 - Do not modify keys, only translate the values
 - If a term should remain in English (e.g. brand names, technical terms), leave it as-is
-- Test your translations for length — some UI elements have limited space
+- Test your translations for length — some UI elements have limited space.
 
 ## Repository Structure
 
